@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ultimate Timer</title>
+<link rel="stylesheet" href="style.css">
+<h2>Ultimate Timer</h2>
+<div class="timer-container">
+  Set Time: 
+  <input type="number" id="minutesInput" placeholder="Min" min="0">
+  <input type="number" id="secondsInput" placeholder="Sec" min="0" max="59">
+  <div id="timer">00:00</div>
+  <button id="startStopBtn">Start</button>
+  <button id="resetBtn">Reset</button>
+  <button id="darkModeBtn">Dark Mode</button>
+  <div id="progressBar">
+    <div id="progress"></div>
+  </div>
+</div>
+
+<h3>Timer History</h3>
+<ul id="history"></ul>
+
+<audio id="alarmSound" src="https://www.soundjay.com/buttons/beep-07.mp3" preload="auto"></audio>
+<link rel="stylesheet" href="script.js">
+</body>
+</html>

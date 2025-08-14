@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px;
+    background-color: #f7f7f7;
+    transition: background-color 0.5s, color 0.5s;
+  }
+  body.dark {
+    background-color: #222;
+    color: #fff;
+  }
+  .timer-container {
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    width: 300px;
+  }
+  body.dark .timer-container {
+    background: #333;
+  }
+  #timer {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  input[type="number"] {
+    width: 50px;
+    padding: 5px;
+    font-size: 16px;
+    margin: 0 5px;
+    text-align: center;
+  }
+  button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  button:hover {opacity:0.8;}
+  #startStopBtn { background-color: #28a745; color: #fff; }
+  #resetBtn { background-color: #dc3545; color: #fff; }
+  #darkModeBtn { background-color: #555; color: #fff; }
+  #progressBar { width: 100%; height: 20px; background: #ddd; border-radius: 10px; overflow: hidden; margin-top: 15px;}
+  #progress { height: 100%; width: 0%; background: #28a745; transition: width 1s linear; }
+  #history { margin-top: 20px; text-align: left; max-height:150px; overflow-y:auto; }
+  #history li { padding:5px; border-bottom:1px solid #ccc; }
+  body.dark #history li { border-bottom:1px solid #555; }
